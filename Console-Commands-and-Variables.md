@@ -21,14 +21,14 @@ Command | Note
 # Console Variables
 Command | Default Value | Note
 | - | :-: | -
-`sm_redbots_manager_debug` | 0 | Enables debug mode for the bot manager
-`sm_redbots_manager_debug_actions`| 0 | Enables debug mode for bot actions
+`sm_redbots_manager_debug` | 0 | Enables debug mode for the bot manager.
+`sm_redbots_manager_debug_actions`| 0 | Enables debug mode for bot actions.
 `sm_redbots_manager_mode` | 0 | The current mode of the bot manager.
-`sm_redbots_manager_use_custom_loadouts` | 0 | Allows bots to spawn in the game with their own unique set of weapons
-`sm_redbots_manager_kick_bots` | 1 | Kicks all active bots when the wave completed or failed
+`sm_redbots_manager_use_custom_loadouts` | 0 | Allows bots to spawn in the game with their own unique set of weapons.
+`sm_redbots_manager_kick_bots` | 1 | Kicks all active bots when the wave completed or failed.
 `sm_redbots_manager_min_players` | 3 | Minimum amount of human players and Defender bots required to start the game. It serves as a baseline and is adjusted based on the mission difficulty. Only used in mode MANAGER_MODE_MANUAL_BOTS.
 `sm_redbots_manager_defender_team_size` | 6 | The ideal team size of Red team. This value is factored in calculating how many bots to add appropriately.
-`sm_redbots_manager_ready_cooldown` | 30.0 | Delay before anyone can be ready again
+`sm_redbots_manager_ready_cooldown` | 30.0 | Delay before anyone can be ready again.
 `sm_redbots_manager_keep_bot_upgrades` | 0 | *TBD*
 `sm_redbots_manager_bot_upgrade_interval` | -1 | The time (in seconds) between each upgrade purchase the bot does during the Upgrade behavior. Set to -1 to use random variance.
 `sm_redbots_manager_bot_use_upgrades` | 1 | Allow bots to purchase upgrades.
