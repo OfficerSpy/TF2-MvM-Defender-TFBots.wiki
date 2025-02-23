@@ -37,6 +37,6 @@ Command | Default Value | Note
 `sm_redbots_manager_bot_max_tank_attackers` | 3 | Maximum amount of bots that are allowed to focus on Tank.
 `sm_redbots_manager_bot_aim_skill` | 0 | Method of bot aiming:<br>0 = normal<br>1 = more reactive<br>2 = way more reactive
 `sm_redbots_manager_bot_reflect_skill` | 1 | How bot uses airblast:<br>0 = normal<br>1 = improved against players<br>2 = improved against players and projectiles
-`redbots_manager_bot_reflect_chance` | 100.0 | Percentage chance bot will reflect incoming projectiles. Only used when `sm_redbots_manager_bot_reflect_skill` is >= 2.
+`redbots_manager_bot_reflect_chance` | 100.0 | Percentage chance bot will reflect incoming projectiles. Only used when `sm_redbots_manager_bot_reflect_skill` is ≥ 2.
 `sm_redbots_manager_bot_hear_spy_range` | 3000.0 | Range (HU/s) at which bots will react to visible robot Spy laughter.
 `sm_redbots_manager_extra_bots` | 1 | How many more extra bots are allowed to be added.
