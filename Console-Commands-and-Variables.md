@@ -23,8 +23,8 @@ Command | Default Value | Note
 | - | :-: | -
 `sm_redbots_manager_debug` | 0 | Enables debug mode for the bot manager.
 `sm_redbots_manager_debug_actions`| 0 | Enables debug mode for bot actions.
-`sm_redbots_manager_mode` | 0 | The current mode of the bot manager.
-`sm_redbots_manager_bot_lineup_mode` | 0 | How the mod handles bot team composition.
+`sm_redbots_manager_mode` | 0 | The current mode of the bot manager controlling how bots are added.<br>0 = summoned by vote<br>1 = summoned by players using ready status toggle<br>2 = summoned only when the wave starts
+`sm_redbots_manager_bot_lineup_mode` | 0 | How the mod handles bot team composition.<br>0 = random classes<br>1 = classes by RED players' preferences<br>2 = class must be chosen by a RED player<br>3 = class by player preference or chosen
 `sm_redbots_manager_use_custom_loadouts` | 0 | Allows bots to spawn in the game with their own unique set of weapons.
 `sm_redbots_manager_kick_bots` | 1 | Kicks all active bots when the wave completed or failed.
 `sm_redbots_manager_min_players` | 3 | Minimum amount of human players and Defender bots required to start the game. It serves as a baseline and is adjusted based on the mission difficulty. Only used in mode MANAGER_MODE_MANUAL_BOTS.
