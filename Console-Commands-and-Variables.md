@@ -7,7 +7,7 @@ Command | Note
 `sm_viewbotlineup`<br>`sm_botlineup` | Shows the current group of bots that will spawn in on the next summon.
 `sm_rerollbotclasses`<br>`sm_rerollbots`<br>`sm_rollbots` | Shuffle the current bot lineup.
 `sm_playwithbots` | Summons a random group of bots when on Blue team.
-`sm_requestbot` | Adds an additional bot, if possible. The amount that can be added is based on the value of `sm_redbots_manager_extra_bots`
+`sm_requestbot` | Adds an additional bot, if possible. The amount that can be added is based on the value of `sm_redbots_manager_extra_bots`. Can specify a class name to add a specific kind of bot. Can specify "random" to add a bot with a randomly chosen class.
 `sm_choosebotteam`<br>`sm_cbt` | Choose your ideal lineup of bots.
 
 # Admin Commands
@@ -39,6 +39,7 @@ Command | Default Value | Note
 `sm_redbots_manager_bot_aim_skill` | 0 | Method of bot aiming:<br>0 = normal<br>1 = more reactive<br>2 = way more reactive
 `sm_redbots_manager_bot_reflect_skill` | 1 | How bot uses airblast:<br>0 = normal<br>1 = improved against players<br>2 = improved against players and projectiles
 `redbots_manager_bot_reflect_chance` | 100.0 | Percentage chance bot will reflect incoming projectiles. Only used when `sm_redbots_manager_bot_reflect_skill` is ≥ 2.
+`sm_redbots_manager_bot_backstab_skill` | 0 | How bot backstabs:<br>0 = backstab based on player's angles<br>1 = backstab based on when knife is raised
 `sm_redbots_manager_bot_hear_spy_range` | 3000.0 | Range (HU/s) at which bots will react to visible robot Spy laughter.
 `sm_redbots_manager_extra_bots` | 1 | How many more extra bots are allowed to be added.
 `sm_redbots_manager_bot_notice_spy_time` | 0.0 | How long before bots react to Spy robot laughter.
