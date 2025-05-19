@@ -14,7 +14,7 @@ Command | Note
 Command | Note
 | - | -
 `sm_addbots` | Shows a menu of each class. Selecting any item will spawn a bot under that class.
-`sm_purgebots` | Kicks all current active bots from the game.
+`sm_purgebots` | Kicks all current active bots from the game. Specify argument "1" to also stop the bot manager from managing bots.
 `sm_botmanager_stop` | Tells the bot manager to stop managing bots.
 `sm_view_bot_upgrades` | Gives attribute data of the specified player. You can specify a slot to the attributes of a certain weapon.
 
