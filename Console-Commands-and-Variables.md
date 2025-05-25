@@ -31,7 +31,7 @@ Command | Default Value | Note
 `sm_redbots_manager_defender_team_size` | 6 | The ideal team size of Red team. This value is factored in calculating how many bots to add appropriately.
 `sm_redbots_manager_ready_cooldown` | 30.0 | Delay before anyone can be ready again.
 `sm_redbots_manager_keep_bot_upgrades` | 0 | *TBD*
-`sm_redbots_manager_bot_upgrade_interval` | -1 | The time (in seconds) between each upgrade purchase the bot does during the Upgrade behavior. Set to -1 to use random variance.
+`sm_redbots_manager_bot_upgrade_interval` | 0.1 | The time (in seconds) between each upgrade purchase the bot does during the Upgrade behavior. Set to -1 to use random variance.
 `sm_redbots_manager_bot_use_upgrades` | 1 | Allow bots to purchase upgrades.
 `sm_redbots_manager_bot_buyback_chance` | 5 | Chance the bot decides to buyback into the game while dead.
 `sm_redbots_manager_bot_buy_upgrades_chance` | 50 | Chance the bot decides to buy upgrades after respawning.
